@@ -4,21 +4,21 @@ blank_issues_enabled : false
 contact_links:
 
 -   about : Read the steps on how to publish your addon.
-    name : 📤 𝗣𝘂𝗯𝗹𝗶𝘀𝗵
+    name : 📤 Publish
     url : https://freecad.github.io/Addon-Academy/Guides/Publishing
 
 -   about : Join the community on our Discord.
-    name : 💬 𝗗𝗶𝘀𝗰𝗼𝗿𝗱
+    name : 💬 Discord
     url : https://discord.gg/U52CaAQ7j3
 
 -   about : Join the community on our Forum.
-    name : 💬 𝗙𝗼𝗿𝘂𝗺
+    name : 💬 Forum
     url : https://forum.freecad.org/viewforum.php?f=65
 
 -   about : Start building with our template.
-    name : 📦 𝗧𝗲𝗺𝗽𝗹𝗮𝘁𝗲
+    name : 📦 Template
     url : https://github.com/FreeCAD/Addon-Template
 
 -   about : Learn about addons in our academy.
-    name : 🎓 𝗔𝗰𝗮𝗱𝗲𝗺𝘆
+    name : 🎓 Academy
     url : https://github.com/FreeCAD/Addon-Academy

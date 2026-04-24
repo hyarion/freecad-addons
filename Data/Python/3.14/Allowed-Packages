@@ -2,7 +2,7 @@
 # SPDX-FileNotice: Part of the FreeCAD project.
 
 #
-#   𝗔𝗹𝗹𝗼𝘄𝗲𝗱 𝗣𝘆𝘁𝗵𝗼𝗻 𝗣𝗮𝗰𝗸𝗮𝗴𝗲𝘀
+#   Allowed Python Packages
 #
 #   List of allowed Python packages that
 #   addons can request to be installed.
@@ -19,7 +19,7 @@
 #
 
 #
-#   𝗣𝗮𝗰𝗸𝗮𝗴𝗲𝘀
+#   Packages
 #
 
 PyOpenGL

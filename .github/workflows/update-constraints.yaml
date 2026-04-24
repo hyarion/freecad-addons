@@ -7,7 +7,7 @@
 #
 
 #
-#   𝗡𝗼𝘁𝗲
+#   Note
 #   Current the CI will fail if any package is not
 #   available for a particular version of Python.
 #
